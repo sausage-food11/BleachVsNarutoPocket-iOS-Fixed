@@ -1,0 +1,10 @@
+# Single source of truth for every external Git dependency.
+# Format: <path>|<url>|<pinned commit SHA>
+# The three external/* entries are REAL Git submodules (gitlink, mode 160000);
+# scripts/ios/repair_submodules.sh creates/repairs them from this file and
+# scripts/ios/verify_submodules.sh checks the parent index against it.
+# SHAs come from the repository's own docs/ios-audit.md; the repair script
+# fetches each SHA from its remote and fails loudly if it does not exist.
+external/TagAssets|https://github.com/5DPLAY-Game-Studio/BleachVsNaruto_TagAssets.git|29dcdc2d2aa290eee2d12feb70bbc00bec0af84f
+external/BleachVsNaruto|https://github.com/5DPLAY-Game-Studio/BleachVsNaruto.git|891f5776dbdf3cbf40919e27aa8d6e77a5f66c97
+external/FlashSrc|https://github.com/5DPLAY-Game-Studio/BleachVsNaruto_FlashSrc.git|4d8174bb51009ca62a477bd7dd62f50a7f3ab049
